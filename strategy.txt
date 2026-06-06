@@ -1,0 +1,6 @@
+How did I solve phase 4?
+
+- I use C instead of Python for phase 4 because of its lightning speed compared to Python. You can read more here: https://medium.com/@raihansltn/why-is-c-faster-than-python-os-level-perspective-04d6e485e3ae
+- Instead writing English word of each number after processing, I append that word to a buffer. When the for loop ends, I write the buffer to the output file.
+
+
